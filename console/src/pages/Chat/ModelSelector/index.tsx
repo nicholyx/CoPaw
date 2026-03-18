@@ -199,6 +199,7 @@ export default function ModelSelector() {
       dropdownRender={() => dropdownContent}
       trigger={["click"]}
       placement="bottomLeft"
+      getPopupContainer={() => document.body}
     >
       <div
         className={[styles.trigger, open ? styles.triggerActive : ""].join(" ")}
